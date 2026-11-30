@@ -1,4 +1,4 @@
-# 🛡️ NOVA_Mitra — Intelligent Emergency Decision-Support Assistant
+#  NOVA_Mitra — Intelligent Emergency Decision-Support Assistant
 > *"When disaster strikes, seconds turn into lifetimes. NOVA_Mitra turns panic into prioritized action."*
 
 [![React](https://img.shields.io/badge/React-18.3.1-61DAFB?logo=react&logoColor=black)](https://reactjs.org/)
@@ -26,13 +26,13 @@ During this state:
 
 ---
 
-## ⚡ The Triage Trio: Emergency Protocol
+## The Triage Trio: Emergency Protocol
 
 NOVA_Mitra adheres to India's dedicated and unified dispatch routing:
 
 ```
 ┌─────────────────────────────────────────────────────────────┐
-│                   🚨 THE TRIAGE TRIO                        │
+│                    THE TRIAGE TRIO                        │
 ├─────────────────┬───────────────────────┬───────────────────┤
 │ Medical Crisis  │ Fire & Disaster       │ Police & Threat   │
 │ 🚑 DIAL 108     │ 🚒 DIAL 112           │ 🚔 DIAL 100       │
@@ -111,7 +111,7 @@ NOVA_Mitra intentionally abandons the dark, glowing, crypto-dashboard tropes of 
 
 ---
 
-## 🕹️ Interactive Features
+##  Interactive Features
 
 | Capability | Technical Mechanism | Survival Benefit |
 | :--- | :--- | :--- |
